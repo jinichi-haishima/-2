@@ -1,0 +1,76 @@
+body {
+    background-color: #f4f9ff;
+    margin: 0;
+}
+
+.photobook{
+    max-width: 1000px;
+    margin: 0 auto;
+}
+/* header */
+.header{
+    width: 100%;
+    height: 70px;
+    position: relative;
+}
+.header a img{
+    width: 200px;
+    height: auto;
+    position: absolute;
+    bottom: 0;
+}
+.main__photo{
+    margin-bottom: 100px;
+}
+/* index */
+.index{
+    background-color: white;
+}
+.index__s{
+    margin-left: 170px;
+    line-height: 3;
+    padding: 15px 0;
+}
+.index__s ol li{
+    margin-left: 20px;
+}
+
+/* section */
+.sections{
+    display: flex;
+    justify-content: space-around;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.left h2{
+    padding: 10px 0 10px 0;
+}
+.left img{
+    width: 300px;
+    height: auto;
+
+}
+.right{
+    padding-top: 30px;
+}
+.right h3{
+    padding-bottom: 30px;
+    border-bottom: solid 1px gray;
+}
+.right__coment{
+    padding: 30px 0 30px 0;
+    border-bottom: solid 1px gray;
+}
+.right__coment--2{
+    padding: 30px 0 30px 0;
+}
+.right a{
+    color: black;
+}
+
+.small{
+    margin-left: 170px;
+    font-size: 10px;
+    padding-top: 100px;
+}
